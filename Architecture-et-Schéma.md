@@ -201,7 +201,7 @@ Pour consulter le schéma de l'application sur Miro, cliquez sur [ce lien](https
 <br>
 
 Sinon, le voici:
-![image](uploads/fd67fa9ada9285fbc14f2724aef31023/image.png)
+![image](https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/4321814b-24aa-419d-babe-2f096b299ae3)
 
 
 # 3. Conclusion
