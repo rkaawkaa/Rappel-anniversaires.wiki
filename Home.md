@@ -35,7 +35,7 @@ Ce projet est une application mobile développée en React Native avec FireBase.
 Pour voir seulement le schéma de l'application, vous pouvez suivre ce lien:<br>
 [Lien Miro du schéma de l'application](https://miro.com/app/board/uXjVMbsIOhQ=/?moveToWidget=3458764550898934803&cot=14)
 
-**Pour voir les différentes fonctionnalités de l'application à travers un parcours utilisateur et des captures d'écrans de l'application, cliquez [ici](Parcours Utilisateur).**
+**Pour voir les différentes fonctionnalités de l'application à travers un parcours utilisateur et des captures d'écrans de l'application, cliquez [ici](Parcours%20Utilisateur).**
 
 
 **Pour la documentation technique des compétences que j'ai développées, voici le sommaire :**
