@@ -220,7 +220,7 @@ firebase deploy --only functions
 Après quelques instants, la fonction est crée. Nous pouvons la retrouver en nous connectant sur Firebase, puis sur le menu de gauche, en cliquant sur "Functions".
 On pourra également voir les différents messages envoyées et les logs sur la console google de firebase mais également sur le tableau de bord de Twilio.
 
-![image](uploads/8c0a35b99d90cb3b73233ddb5fe44292/image.png)
+![image](https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/f9c4880a-fa84-43c5-bad7-fb82ee6664a2)
 <img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/13813824-29cb-4bfb-9c9d-1137056a9109" width="216" height="384">
 # 6. Modification de la fonction Cloud
 
