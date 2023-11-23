@@ -45,14 +45,19 @@ De plus, nous voyons que nous devons remplir les champs selon certains critères
 
 Après avoir renseigné tous les champs, nous pouvons cliquer sur "Créer". 
 Nous avons une alerte nous indiquant que le contact a bien été crée et la liste est directement mise à jour avec notre nouveau contact. Nous pouvons voir que le nom et le prénom ont été formatés. (nom en majuscule, prénom avec la première lettre en majuscule.)<br><br>
-//Fourrée 1
-
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/37740fe3-63be-4971-b4a9-587a183d49f8" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/7eaffca3-f30f-40a8-8982-979a22830de2" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/7f070dda-2ac6-4e54-a2d0-70a31db3bb77" width="216" height="384">
 ## 4. Modification d'un contact
 
 Pour modifier un contact, nous pouvons cliquer sur son icône de modification dans l'écran des contacts. Cela ouvre cette page avec les champs préremplis et un titre pertinent :
 écran
 Nous pouvons modifier un champ, et cliquer sur "Modifier". Cela nous envoie un toast nous confirmant la bonne modification du contact.<br><br>
-//Fourrée 2
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/48caa0bb-06a5-4566-b93a-04c63fe6bca8" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/bc27699a-40ee-49f6-b3b7-074d130fa66b" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/abfb37d4-e645-4d70-9223-e448e33b90f5" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/efd07659-1482-41ae-ac53-fa4a1b41e17c" width="216" height="384">
+
 <br>Marcel Pagnol est désormais catégorisé comme étant de notre famille.
 
 
@@ -60,26 +65,30 @@ Nous pouvons modifier un champ, et cliquer sur "Modifier". Cela nous envoie un t
 
 Pour ajouter une photo de profil à un contact, (possible lors de la création d'un contact comme lors d'une modification), nous pouvons cliquer sur l'icône d'ajout de photos (ou sur la photo si le contact en a déjà une).
 Cela ouvrira notre galerie de photos et nous pouvons sélectionner la photo que nous désirons, la redimensionner puis confirmer la sélection :<br><br>
-//Fourrée 3: 
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/086a5742-21fb-483f-bab1-2dec714409ea" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/4d12fed7-878d-47e9-a599-b49ea7701a10" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/6ee763bb-98c3-4337-b95a-065b5e36e43c" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/82447e37-f328-4125-8214-e608d99f6931" width="216" height="384">
 
 ## 6. Suppression d'un contact
 
 Pour supprimer un contact, nous pouvons cliquer sur son icone de suppression dans l'écran de contacts 
 Cela ouvre cette pop-up nous demandant confirmation.
 Si nous cliquons sur "Confirmer", alors nous recevons un toast nous indiquant que le contact a bien été supprimé et les listes sont directement mises à jour.<br><br>
-//Fourée 4 : 
-
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/6db9ae27-995a-4079-af11-1846e15bf9ba" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/76d268f1-e5aa-4891-b220-0543402c482b" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/97670f14-c87f-49f5-afd5-ddf70f0b05a9" width="216" height="384">
 ## 7. Ecran Paramètres
 
 Pour le moment, l'écran de paramètres ne comporte rien mais des fonctionnalités futures vont venir le rendre utile et indispensable.<br><br>
-<img src="uploads/9fb33245af0300e551e00ba794f9329e/image.png" width="216" height="384">
-
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/06df6ee3-229d-4d87-ac3b-911c755d558b" width="216" height="384">
 
 
 ## 8. Réception d'un message envoyé automatiquement
 
 Voici les messages que nous recevons automatiquement de la part de Twilio après avoir configuré correctement notre Cloud Function en lien avec notre RealTime Database :<br><br>
-<img src="uploads/15bc90bde4910ea6bc2a92ad83046220/image.png" width="216" height="384">
-<img src="uploads/abe6a580351e06352a0d7a62865c9943/image.png" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/99063868-b1c1-45d5-aaeb-60367b9ba0a2" width="216" height="384">
+<img src="https://github.com/rkaawkaa/Rappel-anniversaires/assets/88223901/1ff36309-385e-4ec6-90ab-8c8eece0ca3d" width="216" height="384">
+
 
 **Retournez au sommaire [ici](home).**
